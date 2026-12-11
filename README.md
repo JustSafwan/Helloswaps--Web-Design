@@ -1,5 +1,3 @@
-# Visit site: https://dev-safwan.github.io/assignment-1/#
-
 # HelloSwaps
 
 HelloSwaps is a commission-free cryptocurrency marketplace that allows users to buy and sell digital assets quickly and securely.
